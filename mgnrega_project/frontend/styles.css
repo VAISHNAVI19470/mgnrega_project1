@@ -1,0 +1,23 @@
+
+:root{--accent:#0b6;--bg1:#eef7ff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Arial;background:linear-gradient(180deg,var(--bg1),#fff);color:#113}
+.wrap{max-width:1100px;margin:0 auto;padding:18px}
+.site-header{background:linear-gradient(90deg,#0aa,#06f);color:white;padding:20px 0}
+.site-header h1{margin:0;font-size:28px;letter-spacing:0.3px}
+.tag{opacity:0.95;margin-top:6px;font-size:14px}
+.main-grid{display:grid;grid-template-columns:300px 1fr;gap:18px;margin-top:20px}
+.side{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 8px 24px rgba(10,10,20,0.06)}
+.content{display:flex;flex-direction:column;gap:12px}
+.summary-cards{display:flex;gap:12px;flex-wrap:wrap}
+.card, .chart-card{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 8px 24px rgba(10,10,20,0.06)}
+.summary {font-size:13px;color:#445}
+#district{width:100%;padding:10px;border-radius:6px;border:1px solid #dce;}
+button{background:var(--accent);color:#fff;border:0;padding:10px 12px;border-radius:8px;cursor:pointer;font-weight:600}
+canvas{width:100%;height:auto;display:block;border-radius:6px;background:linear-gradient(180deg,#fff,#f9f9ff)}
+.raw{max-height:240px;overflow:auto}
+.site-footer{margin-top:24px;padding:18px;text-align:center;color:#556;font-size:13px}
+.summary-card{flex:1;min-width:180px;padding:12px;border-radius:8px;background:linear-gradient(180deg,#fff,#f7fff7)}
+.summary-card h4{margin:0 0 6px}
+// small responsive
+@media (max-width:900px){.main-grid{grid-template-columns:1fr;width:94%;padding:8px}.side{order:2}}

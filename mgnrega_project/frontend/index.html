@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MGNREGA Telangana — Portfolio Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>MGNREGA Telangana</h1>
+      <p class="tag">District performance dashboard</p>
+    </div>
+  </header>
+  <main class="wrap main-grid">
+    <aside class="side">
+      <label for="district">Select District</label>
+      <select id="district"></select>
+      <button id="load">Load District</button>
+      <hr>
+      <h3>Quick Compare</h3>
+      <canvas id="compareChart" width="300" height="180"></canvas>
+    </aside>
+    <section class="content">
+      <div class="summary-cards" id="cards"></div>
+      <div class="chart-card">
+        <h3 id="chartTitle">Monthly Workers (last 12 months)</h3>
+        <canvas id="workersChart" width="700" height="220"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>Funds Trend (₹)</h3>
+        <canvas id="fundsChart" width="700" height="160"></canvas>
+      </div>
+      <div class="raw card">
+        <h4>Raw Data (JSON)</h4>
+        <pre id="raw"></pre>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Created for interview / internship demo • Pure Java backend + HTML/CSS/JS • Offline data</div>
+  </footer>
+<script src="app.js"></script>
+</body>
+</html>
